@@ -3,145 +3,419 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jahnavi Pandey</title>
+  <title>Jahnavi Brajesh Pandey | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" href="media/favicon.png" />
 </head>
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar">
-    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-brand">Jahnavi Pandey</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
-      <li><a href="#resume">Resume</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#resume">Contact</a></li>
     </ul>
   </nav>
 
   <!-- Hero Section -->
-  <section class="hero">
+  <header id="home" class="hero">
     <div class="hero-content">
+      <span class="hero-tag">B.Tech Computer Engineering &bull; UMIT (SNDT)</span>
       <h1>Jahnavi Pandey</h1>
-      <p>Passionate about building innovative tech solutions.</p>
+      <p>Building scalable backend systems, AI-assisted enterprise tooling, and decentralized web applications.</p>
       <div class="social-icons">
-        <a href="https://github.com/Jahnavi30-p" target="_blank">
+        <a href="https://github.com/Jahnavi30-p" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <img src="media/github-icon.png" alt="GitHub" />
         </a>
-        <a href="https://www.linkedin.com/in/jahnavi-pandey-b6668528b/" target="_blank">
+        <a href="https://www.linkedin.com/in/jahnavi-pandey-b6668528b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <img src="media/linkedin-icon.png" alt="LinkedIn" />
         </a>
       </div>
-      <a href="#about" class="btn">More about me</a>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-hero-primary">More About Me</a>
+        <a href="#projects" class="btn btn-hero-secondary">View Projects</a>
+      </div>
     </div>
-  </section>
+  </header>
 
   <!-- About Section -->
   <section id="about" class="section">
-    <h2>About Me</h2>
-    <div class="about-container">
-      <img src="media/profile.jpeg" alt="Profile Picture" class="profile-pic" />
-      <div class="about-text">
-        <p style="text-align: center; font-size: large;">
-          My name is Jahnavi Pandey, a Computer Engineering student with a passion for building real-world solutions through innovative technology and clean design. Skilled in C++, HTML, CSS,Java and JavaScript. Driven by a strong sense of purpose, I’ve contributed to impactful projects. I’m eager to bring my skills into software engineering roles where I can solve problems and craft meaningful user experiences.
-        </p>
-        <div style="margin-top: 1rem; text-align: center;">
-          <a href="#resume" class="btn">Resume</a>
+    <div class="container">
+      <div class="section-header">
+        <h2>About Me</h2>
+      </div>
+      <div class="about-container reveal">
+        <img src="media/profile.jpeg" alt="Jahnavi Brajesh Pandey" class="profile-pic" />
+        <div class="about-text">
+          <p>
+            I am <strong>Jahnavi Brajesh Pandey</strong>, a final-year Computer Engineering undergraduate (Minor in Embedded Systems) at Usha Mittal Institute of Technology, SNDT Women's University, maintaining an <strong>8.95/10 CGPA</strong>.
+          </p>
+          <p>
+            Most recently, I interned as a <strong>Technology, Data &amp; Innovation Intern at Deutsche Bank</strong> in Pune, where I architected an MQ Model Context Protocol (MCP) server in Python and Uvicorn to automate diagnostic workflows for enterprise messaging incidents. Across internships and full-stack projects, I enjoy bridging AI/ML, asynchronous enterprise infrastructure, and Web3 to solve real-world engineering problems.
+          </p>
+          <div class="about-actions">
+            <a href="#resume" class="btn btn-primary">Resume &amp; Contact</a>
+            <a href="https://github.com/Jahnavi30-p" target="_blank" rel="noopener noreferrer" class="btn">GitHub Profile</a>
+          </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Leadership Section -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Experience &amp; Leadership</h2>
+      </div>
+
+      <h3 class="subsection-title">Internships</h3>
+      <div class="experience-grid">
+        <article class="experience-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>Technology, Data &amp; Innovation Intern</h3>
+              <p class="org-name">Deutsche Bank &bull; Pune, India</p>
+            </div>
+            <span class="date-badge">June 2026 – July 2026</span>
+          </div>
+          <ul>
+            <li>Architected and deployed an MQ Model Context Protocol (MCP) Server in Python and Uvicorn to automate AI-assisted diagnostic workflows for <code>dbusMQ</code> connectivity incidents, reducing L2 support overhead.</li>
+            <li>Validated client-server tool execution and REST API endpoints using MCP Inspector, <code>curl</code>, and a Streamlit AI Controller interface, mitigating SDK and package compatibility issues in enterprise environments.</li>
+            <li>Investigated enterprise messaging architecture (IBM MQ, Mainframe, MOM) and monitoring infrastructure (Solace SEMP, Geneos/Netprobe), authoring technical handover and onboarding guides.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>AI and Green Skills Intern</h3>
+              <p class="org-name">Edunet Foundation (AICTE &amp; Shell)</p>
+            </div>
+            <span class="date-badge">August 2025</span>
+          </div>
+          <ul>
+            <li>Applied AI fundamentals, climate literacy, and model training methodologies toward social good and sustainable technology initiatives.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>Web Development Intern</h3>
+              <p class="org-name">Prodigy Infotech</p>
+            </div>
+            <span class="date-badge">July 2025</span>
+          </div>
+          <ul>
+            <li>Engineered responsive web applications—including a personal portfolio, stopwatch, and real-time weather app—using HTML, CSS (Flexbox/Grid), and JavaScript with cross-device compatibility.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="subsection-title section-divider-title">Leadership &amp; Achievements</h3>
+      <div class="experience-grid">
+        <article class="experience-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>General Secretary &amp; Vice Chairperson</h3>
+              <p class="org-name">SNDT ACM-W Student Chapter</p>
+            </div>
+            <span class="date-badge">July 2024 – April 2026</span>
+          </div>
+          <ul>
+            <li>Directed the official chapter website launch and led execution of technical bootcamps, intercollegiate outreach programs, and university forums reaching 40+ students in AI outreach.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>Technical Representative</h3>
+              <p class="org-name">SNDT ACM-W Student Chapter &bull; <em>Best Representative 2023–24</em></p>
+            </div>
+            <span class="date-badge">Sept 2023 – May 2024</span>
+          </div>
+          <ul>
+            <li>Managed platform operations, speaker coordination, and workflow documentation for chapter hackathons and technical webinars.</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2>Recent Projects</h2>
-    <div class="projects-container">
-      <div class="project-card">
-        <h3>Library Management System</h3>
-        <p>Created a console-based Library Management System with a menu-driven interface to manage book records efficiently. Implemented features such as add, search, delete, update, and view, using Object-Oriented Programming and binary file handling. Utilized C++ Standard Template Library (STL) for efficient data manipulation and focused on modular, scalable design principles.</p>
-        <a href="https://github.com/Jahnavi30-p/library-management-system" class="btn" target="_blank">View Project</a>
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
       </div>
-      <div class="project-card">
-        <h3>Quiz Game</h3>
-        <p>Created a console-based Quiz Game with a menu-driven interface to test user knowledge interactively. Implemented features such as randomized question selection, answer validation, score calculation, and file-based result storage. Utilized Object-Oriented Programming and C++ Standard Template Library (STL) for structured data handling and ensured modular, scalable design.</p>
-        <a href="https://github.com/Jahnavi30-p/quiz-game-randomized" class="btn" target="_blank">View Project</a>
-      </div>
-    </div>
-  </section>
+      <div class="projects-container">
+        <article class="project-card featured-card reveal">
+          <div class="project-header">
+            <h3>EduProof: Decentralized Academic Integrity Platform</h3>
+            <span class="project-badge">Featured</span>
+          </div>
+          <div class="tech-tags">
+            <span>React.js</span>
+            <span>Firebase</span>
+            <span>Solidity</span>
+            <span>Ethereum</span>
+            <span>IPFS</span>
+            <span>OpenCV</span>
+          </div>
+          <p>
+            Engineered a decentralized academic evaluation platform utilizing Ethereum smart contracts and IPFS for tamper-resistant event logging and QR-based credential verification. Integrated automated grading pipelines and OpenCV-based image processing models for real-time exam monitoring into full-stack role-based dashboards.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p" class="btn" target="_blank" rel="noopener noreferrer">Explore on GitHub</a>
+          </div>
+        </article>
 
-  <!-- Additional Projects -->
-  <section class="section">
-    <h2>Additional Projects</h2>
-    <div class="projects-container">
-      <div class="project-card">
-        <h3>To Do List</h3>
-        <p>Designed and implemented a task management application with key features such as adding, updating, deleting, and viewing tasks. Utilized Java with Object-Oriented Programming (OOP) principles and file handling for data storage without a database. Ensured a user-friendly experience through a simple CLI and GUI interfaces while maintaining modular and maintainable code.</p>
-        <a href="https://github.com/Jahnavi30-p/To_Do_List" class="btn" target="_blank">View Project</a>
+        <article class="project-card featured-card reveal">
+          <div class="project-header">
+            <h3>College LLM: Interactive Educational Companion</h3>
+            <span class="project-badge">Featured</span>
+          </div>
+          <div class="tech-tags">
+            <span>Python</span>
+            <span>Streamlit</span>
+            <span>OpenAI API</span>
+            <span>NLP</span>
+            <span>Regex</span>
+          </div>
+          <p>
+            Architected a context-grounded educational companion in Python and Streamlit leveraging GPT-4o-mini to deliver automated chapter summaries, dynamic Q&amp;A, and coding exercises. Built a local keyword retrieval and regex-based text processing pipeline to ground responses in curated Data Science corpora and minimize hallucination.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p" class="btn" target="_blank" rel="noopener noreferrer">Explore on GitHub</a>
+          </div>
+        </article>
       </div>
-      <div class="project-card">
-        <h3>Match Cards (Memory Game)</h3>
-        <p>Developed a GUI-based Match Cards Memory Game in Java with interactive card-flipping mechanics to enhance memory and logic skills. Implemented features such as randomized card shuffling, real-time matching logic, score tracking, and sound effects. Utilized Java Swing for interface design and applied Object-Oriented Programming principles for clean, modular architecture.</p>
-        <a href="https://github.com/Jahnavi30-p/match-cards-memory-game" class="btn" target="_blank">View Project</a>
-      </div>
-    </div>
-  </section>
 
-  <!-- Experience Section -->
-  <section id="experience" class="section">
-    <h2>Experiences</h2>
-    <div class="experience-grid">
-      <div class="experience-card">
-        <h3>General Secretary – SNDT ACM-W Student Chapter</h3>
-        <p><em>July 2024 – May 2026</em></p>
-        <ul>
-          <li>Directed the launch of the official ACM-W website, coordinating technical, design, and content teams.</li>
-          <li>Led execution of major tech events, bootcamps, and intercollegiate outreach programs.</li>
-          <li>Mentored junior members and represented the chapter in university forums.</li>
-          <li>Organized and led the 2024–2025 Hour of Code event on AI, engaging 40+ students.</li>
-        </ul>
-      </div>
-      <div class="experience-card">
-        <h3>Technical Representative – SNDT ACM-W Student Chapter</h3>
-        <p><em>Sept 2023 – May 2024</em></p>
-        <ul>
-          <li>Supported technical execution of hybrid and virtual events.</li>
-          <li>Coordinated with speakers and volunteers for webinars and hackathons.</li>
-          <li>Documented workflows and collaborated using shared tools.</li>
-          <li>Awarded Best Representative of SNDT ACM-W 2023–24.</li>
-        </ul>
+      <h3 class="subsection-title section-divider-title">Core Systems &amp; OOP Repositories</h3>
+      <div class="projects-container">
+        <article class="project-card reveal">
+          <h3>Library Management System</h3>
+          <div class="tech-tags">
+            <span>C++</span>
+            <span>STL</span>
+            <span>OOP</span>
+            <span>Binary File I/O</span>
+          </div>
+          <p>
+            Menu-driven console application to manage book records efficiently with add, search, delete, update, and view operations using Object-Oriented Programming, C++ STL, and binary file handling.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p/library-management-system" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Randomized Quiz Game</h3>
+          <div class="tech-tags">
+            <span>C++</span>
+            <span>STL</span>
+            <span>File Handling</span>
+          </div>
+          <p>
+            Interactive console quiz engine featuring randomized question selection, answer validation, real-time score calculation, and persistent file-based result storage.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p/quiz-game-randomized" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>To Do List (CLI &amp; GUI)</h3>
+          <div class="tech-tags">
+            <span>Java</span>
+            <span>OOP</span>
+            <span>File Storage</span>
+          </div>
+          <p>
+            Modular task management application supporting task creation, updates, deletion, and persistent local file storage without an external database across both CLI and GUI interfaces.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p/To_Do_List" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Match Cards (Memory Game)</h3>
+          <div class="tech-tags">
+            <span>Java</span>
+            <span>Java Swing</span>
+            <span>Event-Driven OOP</span>
+          </div>
+          <p>
+            GUI-based memory game built with Java Swing featuring randomized card shuffling, real-time matching logic, score tracking, and interactive audio feedback.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/Jahnavi30-p/match-cards-memory-game" class="btn" target="_blank" rel="noopener noreferrer">View Project</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Skills Section -->
-  <section id="skills" class="section">
-    <h2>Skills</h2>
-    <div class="skills-columns">
-      <div class="skills-column">
-        <h3>Technical Skills</h3>
-        <div class="skill"><p>HTML/CSS</p><div class="bar"><div style="width: 95%"></div></div></div>
-        <div class="skill"><p>JavaScript</p><div class="bar"><div style="width: 80%"></div></div></div>
-        <div class="skill"><p>C/C++</p><div class="bar"><div style="width: 92%"></div></div></div>
-        <div class="skill"><p>Java</p><div class="bar"><div style="width: 85%"></div></div></div>
-        <div class="skill"><p>Embedded C/C++</p><div class="bar"><div style="width: 92%"></div></div></div>
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Technical &amp; Professional Skills</h2>
       </div>
-      <div class="skills-column">
-        <h3>Soft Skills</h3>
-        <div class="skill"><p>Problem Solving</p><div class="bar"><div style="width: 92%"></div></div></div>
-        <div class="skill"><p>Critical Thinking</p><div class="bar"><div style="width: 85%"></div></div></div>
-        <div class="skill"><p>Adaptability</p><div class="bar"><div style="width: 87%"></div></div></div>
-        <div class="skill"><p>Team Collaboration</p><div class="bar"><div style="width: 90%"></div></div></div>
-        <div class="skill"><p>Leadership</p><div class="bar"><div style="width: 89%"></div></div></div>
+      <div class="skills-grid">
+        <div class="skill-category-card reveal">
+          <h3>Languages &amp; Protocols</h3>
+          <div class="skill-pills">
+            <span>C / C++</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Embedded C/C++</span>
+            <span>Solidity</span>
+            <span>REST APIs</span>
+            <span>JSON</span>
+            <span>MCP (Model Context Protocol)</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card reveal">
+          <h3>Enterprise &amp; Web3</h3>
+          <div class="skill-pills">
+            <span>IBM MQ</span>
+            <span>Asynchronous Messaging (MOM)</span>
+            <span>Mainframe Basics</span>
+            <span>Solace SEMP</span>
+            <span>Geneos / Netprobe</span>
+            <span>Linux / Unix</span>
+            <span>Ethereum Blockchain</span>
+            <span>IPFS</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card reveal">
+          <h3>Tools &amp; Frameworks</h3>
+          <div class="skill-pills">
+            <span>React.js</span>
+            <span>Firebase</span>
+            <span>Streamlit</span>
+            <span>Uvicorn</span>
+            <span>MCP Inspector</span>
+            <span>AI / ML &amp; NLP</span>
+            <span>OpenCV</span>
+            <span>Git &amp; GitHub</span>
+            <span>Conda</span>
+            <span>Keil</span>
+            <span>VS Code</span>
+            <span>Figma</span>
+          </div>
+        </div>
+
+        <div class="skill-category-card reveal">
+          <h3>Core Strengths</h3>
+          <div class="skill-pills">
+            <span>System Architecture</span>
+            <span>Problem Solving</span>
+            <span>Technical Documentation</span>
+            <span>Cross-Team Collaboration</span>
+            <span>Event &amp; Chapter Leadership</span>
+            <span>Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Education</h2>
+      </div>
+      <div class="education-list">
+        <article class="education-card reveal">
+          <div class="card-top">
+            <div>
+              <h3>Usha Mittal Institute of Technology (SNDT Women's University)</h3>
+              <p class="org-name">B.Tech in Computer Engineering (Minor in Embedded Systems) &bull; <strong>CGPA: 8.95 / 10</strong></p>
+            </div>
+            <span class="date-badge">Aug 2023 – Jun 2027</span>
+          </div>
+          <p class="coursework-text">
+            <strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Computer Architecture, Software Engineering, Discrete Mathematics, Image Processing &amp; Computer Vision, IoT &amp; Embedded Systems.
+          </p>
+        </article>
+
+        <div class="education-row">
+          <article class="education-card reveal">
+            <div class="card-top">
+              <div>
+                <h3>Holy Family Junior College</h3>
+                <p class="org-name">Higher Secondary Certificate (HSC) &bull; <strong>71%</strong></p>
+              </div>
+              <span class="date-badge">March 2023</span>
+            </div>
+          </article>
+
+          <article class="education-card reveal">
+            <div class="card-top">
+              <div>
+                <h3>Seven Square Academy</h3>
+                <p class="org-name">Central Board of Secondary Education (CBSE) &bull; <strong>86%</strong></p>
+              </div>
+              <span class="date-badge">March 2021</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume & Contact Section -->
+  <section id="resume" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Resume &amp; Contact</h2>
+      </div>
+      <div class="resume-box reveal">
+        <p>
+          Open to Software Engineering, AI/Backend Systems, and Quantitative/Research internship opportunities (January – June 2027 cycle).
+        </p>
+        <div class="contact-chips">
+          <a href="mailto:pjahnavi3011@gmail.com" class="contact-chip">pjahnavi3011@gmail.com</a>
+          <a href="tel:+919321593684" class="contact-chip">+91 9321593684</a>
+          <span class="contact-chip">Mumbai, India</span>
+          <a href="https://www.linkedin.com/in/jahnavi-pandey-b6668528b/" target="_blank" rel="noopener noreferrer" class="contact-chip">LinkedIn</a>
+        </div>
+        <div class="resume-actions">
+          <a href="Jahnavi_Pandey_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume (PDF)</a>
+          <a href="mailto:pjahnavi3011@gmail.com" class="btn">Send an Email</a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer class="footer">
-    <h2>Get In Touch</h2>
-    <p>I'm currently looking for Software Engineering or Full-Stack internship opportunities. Email me at <a href="mailto:pjahnavi3011@gmail.com">pjahnavi3011@gmail.com</a>.</p>
+    <p>&copy; 2026 Jahnavi Brajesh Pandey &bull; Mumbai, India</p>
+    <p class="footer-sub">
+      <a href="mailto:pjahnavi3011@gmail.com">pjahnavi3011@gmail.com</a> &bull;
+      <a href="https://github.com/Jahnavi30-p" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+      <a href="https://www.linkedin.com/in/jahnavi-pandey-b6668528b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
   </footer>
 
   <!-- External JavaScript -->
